@@ -1,0 +1,42 @@
+# Ambiente virtual
+.venv/
+venv/
+ENV/
+
+# Cache do Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pdb
+
+# Arquivos de log
+*.log
+log.txt
+
+# Entrada do programa
+pasta_pessoas/
+pasta_registros/ 
+
+# Saídas do programa
+resultado/
+
+# Configurações locais do editor/IDE
+.vscode/
+.idea/
+
+# Arquivos temporários do sistema
+.DS_Store
+Thumbs.db
+
+# Dependências baixadas (se não quiser versionar)
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Checkpoints do Jupyter (caso use notebooks futuramente)
+.ipynb_checkpoints/
+
+# Arquivos CSV/relatórios gerados pelo programa
+*.csv
